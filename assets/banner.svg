@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="change-mail: one address in, every account moved">
+  <style>
+    text{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .c{opacity:0;animation:t 7s infinite}
+    @keyframes t{0%,8%{opacity:0}14%,92%{opacity:1}100%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.c{animation:none;opacity:1}}
+  </style>
+  <rect width="1200" height="340" rx="18" fill="#10251f"/>
+  <text x="64" y="138" font-size="76" font-weight="700" fill="#f4f1e6">change-mail</text>
+  <text x="66" y="190" font-size="27" fill="#b9cbbf">Your AI agent moves your accounts</text>
+  <text x="66" y="225" font-size="27" fill="#b9cbbf">to a new email address.</text>
+  <text x="66" y="282" class="m" font-size="19" fill="#ffb454">you@old.com  →  you@yours.com</text>
+  <g font-size="21" fill="#f4f1e6">
+    <rect x="690" y="48" width="446" height="42" rx="8" fill="#1b3a31"/><text x="710" y="76">GitHub</text>
+    <rect x="690" y="99" width="446" height="42" rx="8" fill="#1b3a31"/><text x="710" y="127">Netflix</text>
+    <rect x="690" y="150" width="446" height="42" rx="8" fill="#1b3a31"/><text x="710" y="178">Spotify</text>
+    <rect x="690" y="201" width="446" height="42" rx="8" fill="#1b3a31"/><text x="710" y="229">Airbnb</text>
+    <rect x="690" y="252" width="446" height="42" rx="8" fill="#1b3a31"/><text x="710" y="280">Your bank</text>
+  </g>
+  <g class="m" font-size="18" text-anchor="end">
+    <g fill="#7fe0a8"><text class="c" x="1118" y="75">moved</text><text class="c" x="1118" y="126" style="animation-delay:.6s">moved</text><text class="c" x="1118" y="177" style="animation-delay:1.2s">moved</text><text class="c" x="1118" y="228" style="animation-delay:1.8s">moved</text></g>
+    <text class="c" x="1118" y="279" fill="#ffb454" style="animation-delay:2.4s">you click last</text>
+  </g>
+</svg>

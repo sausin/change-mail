@@ -1,0 +1,14 @@
+{
+  "name": "change-mail",
+  "description": "Move all your accounts to a new email address.",
+  "owner": { "name": "sausin", "url": "https://github.com/sausin" },
+  "plugins": [
+    {
+      "name": "change-mail",
+      "source": "./",
+      "description": "Move all your accounts to a new email address with your AI agent and your own browser.",
+      "homepage": "https://github.com/sausin/change-mail",
+      "license": "MIT"
+    }
+  ]
+}
