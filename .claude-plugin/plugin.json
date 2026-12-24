@@ -1,0 +1,11 @@
+{
+  "name": "change-mail",
+  "version": "0.1.0",
+  "description": "Move all your accounts to a new email address with your AI agent and your own browser.",
+  "author": { "name": "change-mail contributors" },
+  "homepage": "https://github.com/sausin/change-mail",
+  "repository": "https://github.com/sausin/change-mail",
+  "license": "MIT",
+  "keywords": ["email", "migration", "browser", "privacy", "skills"],
+  "skills": "./skills"
+}

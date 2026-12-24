@@ -1,0 +1,7 @@
+node_modules/
+.demo-ledger/
+*.csv
+!skills/change-mail/catalog.csv
+*.mbox
+ledger*.json
+.DS_Store

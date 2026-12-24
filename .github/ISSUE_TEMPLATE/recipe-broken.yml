@@ -1,0 +1,18 @@
+name: A recipe is wrong or outdated
+description: The steps no longer match the site
+title: "[broken] "
+labels: [recipe, broken]
+body:
+  - type: input
+    id: service
+    attributes: { label: Service }
+    validations: { required: true }
+  - type: textarea
+    id: actual
+    attributes:
+      label: What does the site show instead?
+      description: Leave out email addresses, names and account details.
+    validations: { required: true }
+  - type: input
+    id: region
+    attributes: { label: Country or account type, if it could matter }

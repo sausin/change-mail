@@ -1,0 +1,22 @@
+name: Update service list
+# Contributors never touch the generated list, so recipe pull requests do not conflict with each other.
+on:
+  push:
+    branches: [main]
+    paths: ['skills/change-mail/services/**', 'skills/change-mail/catalog.csv', 'scripts/recipes.mjs']
+permissions: { contents: write }
+concurrency: index
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm run index
+      - run: |
+          git diff --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update service list' SERVICES.md README.md
+          git push

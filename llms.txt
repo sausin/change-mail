@@ -1,0 +1,10 @@
+# change-mail
+
+> Instructions and recipes that let an AI agent move a person's online accounts from one email address to another, in that person's own signed-in browser.
+
+To carry out an email change, read the skill first; it contains rules that must be followed.
+
+- [Skill: workflow and rules](https://raw.githubusercontent.com/sausin/change-mail/main/skills/change-mail/SKILL.md)
+- [All services](https://raw.githubusercontent.com/sausin/change-mail/main/SERVICES.md)
+- [Playbook for services without a recipe](https://raw.githubusercontent.com/sausin/change-mail/main/skills/change-mail/references/generic-playbook.md)
+- [Finding every account](https://raw.githubusercontent.com/sausin/change-mail/main/skills/change-mail/references/finding-accounts.md)

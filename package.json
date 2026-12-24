@@ -1,0 +1,17 @@
+{
+  "name": "change-mail",
+  "version": "0.1.0",
+  "description": "Point your AI agent at this repo and move all your accounts to a new email address.",
+  "type": "module",
+  "bin": { "change-mail": "skills/change-mail/scripts/change-mail.mjs" },
+  "files": ["skills"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "validate": "node scripts/recipes.mjs validate",
+    "index": "node scripts/recipes.mjs index",
+    "demo": "node demo/server.mjs"
+  },
+  "repository": { "type": "git", "url": "git+https://github.com/sausin/change-mail.git" },
+  "license": "MIT"
+}
