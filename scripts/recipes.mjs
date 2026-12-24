@@ -84,7 +84,7 @@ export function validateAll(only = []) {
 /** Put the current counts into the README. */
 export function updateReadme(text) {
   const all = load().map(({ slug, text: t }) => parseRecipe(t, slug));
-  const set = (t, tag, n) => t.replace(new RegExp(`(<!--${tag}-->)[\\d,]+(<!--/${tag}-->)`), `$1${n.toLocaleString('en-US')}$2`);
+  const set = (t, tag, n) => t.replace(new RegExp(`(<!--${tag}-->)[\\d,]+(<!--/${tag}-->)`, 'g'), `$1${n.toLocaleString('en-US')}$2`);
   return set(set(text, 'n', all.length), 'v', all.filter((r) => r.status === 'verified').length);
 }
 

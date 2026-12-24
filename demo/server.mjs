@@ -20,9 +20,10 @@ export function createDemo() {
   let base = '';
   const send = (to, from, subject, html) => mail.unshift({ id: mail.length, to, from, subject, html });
 
+  const COLORS = { 'Gopher Forum': '#2f6f4f', 'Teapot Shop': '#a8432f', 'Daily Localhost': '#2b2b2b', 'First Loopback Bank': '#1f3f77', RetroChat: '#6b3f8f', Mail: '#8a5a12' };
   const page = (title, body) => `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>${esc(title)}</title>
-<style>body{font:16px/1.5 system-ui;max-width:40rem;margin:2rem auto;padding:0 1rem}nav{border-bottom:1px solid #ccc;margin-bottom:1rem;padding-bottom:.5rem}label{display:block;margin:1rem 0 .3rem}input{font:inherit;padding:.4rem;width:20rem;max-width:100%}button{font:inherit;padding:.4rem 1rem;margin-top:1rem}</style>
-<nav><b>${esc(title)}</b> · <a href="/">Home</a>${title.includes('Mail') ? '' : ' · <a href="/settings">Settings</a>'}</nav>${body}</html>`;
+<style>:root{--c:${COLORS[title] || '#10251f'}}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#1c1c1c;background:#fff}nav{background:var(--c);color:#fff;padding:.9rem 1.5rem;display:flex;gap:1.2rem;align-items:baseline}nav b{font-size:1.2rem;margin-right:auto}nav a{color:#fff}main{max-width:40rem;margin:0 auto;padding:1rem 1.5rem 2rem}h1{font-size:1.6rem}label{display:block;margin:1rem 0 .3rem;font-weight:600}input{font:inherit;padding:.5rem;width:20rem;max-width:100%;box-sizing:border-box;border:1px solid #888;border-radius:6px}button{font:inherit;font-weight:600;padding:.5rem 1.1rem;margin-top:1rem;border:0;border-radius:6px;background:var(--c);color:#fff}li{margin:.7rem 0}aside{margin-top:2rem;color:#666;font-size:.85rem}main a{color:var(--c)}[role=status]{background:#fff3d6;padding:.6rem .8rem;border-radius:6px}</style>
+<nav><b>${esc(title)}</b><a href="/">Home</a>${title in COLORS && title !== 'Mail' ? '<a href="/settings">Settings</a>' : ''}</nav><main>${body}</main></html>`;
 
   const settings = (a) => `<h1>Account settings</h1><p>Email address: <strong id="email">${esc(a.email)}</strong></p>${
     a.pending ? `<p role="status">Pending change to ${esc(a.pending.to)}. ${a.confirm === 'code' ? 'Enter the code we emailed to the new address.' : 'Open the link we emailed to the new address.'}</p>` : ''}${
